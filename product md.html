@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="km">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MD innovation</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Kantumruy+Pro:wght@300;400;700&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Kantumruy Pro', sans-serif; }
+        .no-scrollbar::-webkit-scrollbar { display: none; }
+        .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+    </style>
+</head>
+<body class="bg-gray-50 text-gray-900">
+
+    <!-- របារខាងលើ (Navbar) -->
+    <nav class="sticky top-0 z-50 bg-white/80 backdrop-blur-md shadow-sm border-b">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <div class="flex items-center gap-2">
+                    <div class="p-2 bg-blue-600 rounded-lg text-white">
+                        <img src="MD innovation.png"width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z"/><path d="M3 6h18"/><path d="M16 10a4 4 0 0 1-8 0"/>
+                    </div>
+                    <span class="text-xl font-bold text-blue-600 hidden sm:block">MD innovation</span>
+                </div>
+
+                <div class="flex-1 max-w-md mx-4 hidden md:block">
+                    <div class="relative">
+                        <span class="absolute left-3 top-1/2 -translate-y-1/2 text-gray-400">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+                        </span>
+                        <input type="text" id="searchInput" placeholder="ស្វែងរកផលិតផល..." class="w-full pl-10 pr-4 py-2 bg-gray-100 border-none rounded-full focus:outline-none focus:ring-2 focus:ring-blue-500 transition-all">
+                    </div>
+                </div>
+
+                <div class="flex items-center gap-4">
+                    <button id="cartBtn" class="relative p-2 text-gray-600 hover:bg-gray-100 rounded-full transition-colors">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="8" cy="21" r="1"/><circle cx="19" cy="21" r="1"/><path d="M2.05 2.05h2l2.66 12.42a2 2 0 0 0 2 1.58h9.78a2 2 0 0 0 1.95-1.57l1.65-7.43H5.12"/></svg>
+                        <span id="cartCount" class="absolute top-0 right-0 bg-red-500 text-white text-[10px] font-bold px-1.5 py-0.5 rounded-full border-2 border-white hidden">0</span>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="bg-gradient-to-r from-blue-700 to-blue-500 text-white py-12 md:py-20 relative overflow-hidden">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="flex flex-col md:flex-row items-center justify-between gap-12">
+                <!-- ផ្នែកអត្ថបទ -->
+                <div class="md:w-1/2 text-center md:text-left">
+                    
+                    <h1 class="text-4xl md:text-6xl font-extrabold mb-8 leading-[1.3] ">
+                        <span class="block mb-4">ទទួលផលិតនិង</span>
+                        <span class="text-white">បង្កើតប្រន</span>
+                    </h1>
+                    <p class="text-blue-100 text-lg mb-10 leading-relaxed max-w-md mx-auto md:mx-0">ជ្រើសរើសទំនិញថ្មីៗ និងពេញនិយមបំផុតសម្រាប់អ្នកនៅថ្ងៃនេះ ជាមួយនឹងសេវាកម្មរហ័សទាន់ចិត្ត។</p>
+                    <button class="bg-white text-blue-600 px-10 py-4 rounded-full font-bold hover:shadow-2xl transition-all transform hover:-translate-y-1">មើលទំនិញទាំងអស់</button>
+                </div>
+                
+                <!-- ផ្នែករូបភាពនៅខាងស្តាំ -->
+                <div class="md:w-1/2 flex justify-center">
+                    <div class="relative w-full max-w-sm">
+                        <!-- រូបភាពផលិតផលលេចធ្លោ -->
+                        <img src="dad.png" alt="ស្បែកជើងទំនើប" class="rounded-3xl shadow-2xl transform rotate-3 hover:rotate-0 transition-transform duration-500 border-4 border-white/20">
+                        <!-- កាតបញ្ចុះតម្លៃតូចមួយលើរូបភាព -->
+                        <div class="absolute -bottom-6 -left-6 bg-white p-4 rounded-2xl shadow-xl text-gray-900 hidden sm:block animate-bounce">
+                            <p class="text-[15px] font-bold text-blue-600 uppercase tracking-tighter">CEO</p>
+                            <p class="font-black text-xl">Mr. SEAN SARUN</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="absolute -bottom-20 -right-20 w-80 h-80 bg-white opacity-10 rounded-full blur-3xl"></div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
+        <div class="flex justify-between items-center mb-10">
+            <h2 class="text-3xl font-bold text-gray-900 tracking-wide">ផលិតផលសម្រាប់ Tester</h2>
+        </div>
+
+        <!-- ផលិតផល (Display 4 items per row on Desktop) -->
+        <div id="productGrid" class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-8">
+            <!-- Products will be injected by JS -->
+        </div>
+    </main>
+
+    <!-- Cart Sidebar -->
+    <div id="cartSidebar" class="fixed inset-0 z-[60] flex justify-end hidden">
+        <div class="absolute inset-0 bg-black/60 backdrop-blur-sm" id="closeCart"></div>
+        <div class="relative w-full max-w-md bg-white h-full shadow-2xl flex flex-col transition-transform">
+            <div class="p-6 border-b flex items-center justify-between">
+                <h2 class="text-xl font-bold tracking-wide">កន្ត្រកទំនិញ</h2>
+                <button id="closeCartBtn" class="p-2 hover:bg-gray-100 rounded-full">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>
+                </button>
+            </div>
+            <div id="cartItems" class="flex-1 overflow-y-auto p-6 space-y-4">
+                <!-- Cart items here -->
+            </div>
+            <div id="cartFooter" class="p-6 border-t bg-white space-y-4 hidden">
+                <div class="flex justify-between items-center mb-2">
+                    <span class="font-bold">សរុប:</span>
+                    <span id="totalPrice" class="text-2xl font-black text-blue-600">$0</span>
+                </div>
+                <button class="w-full py-4 bg-blue-600 text-white rounded-2xl font-bold hover:bg-blue-700 transition-all shadow-lg">បន្តទៅការបង់ប្រាក់</button>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        const products = [
+            { id: 1, name: 'ស្ក្រាប់មុខ ម្ជួរព្រឹក្ស', price: 0, category: 'ប្រភេទស្ក្រាបមុខ', image: 'face scub.png', desc: 'គុណភាពខ្ពស់' },
+            { id: 2, name: 'ស្ក្រាប់មុខ កាហ្វេទឹកឃ្មុំ', price: 0, category: 'ប្រភេទស្ក្រាបមុខ', image: 'face scub1.png', desc: 'គុណភាពខ្ពស់' },
+            { id: 3, name: 'ឈុតសាប៊ូ នាងក្រអូប', price: 0, category: 'ប្រភេទសាប៊ូ', image: 'soap for hair.png', desc: 'គុណភាពខ្ពស់' },
+            { id: 4, name: 'ឡេទឹកអប់ DEODORANT', price: 0, category: 'ឡេទឹកអប់', image: 'form1.png', desc: 'គុណភាពខ្ពស់' },
+            { id: 5, name: 'ក្រែមលាបបបូមាត់', price: 0, category: 'ប្រភេទក្រែម', image: 'krem meat.png', desc: 'គុណភាពខ្ពស់' },
+            { id: 6, name: 'ឈុតបំបាត់សង្វា', price: 0, category: 'ប្រភេទគ្រែមនិងព្រេង', image: 'SORNGVA.png', desc: 'គុណភាពខ្ពស់' },
+            { id: 7, name: 'សាប៊ូម្រះធម្មជាតិ', price: 0, category: 'ប្រភេទសាប៊ូ', image: 'soap body.png', desc: 'គុណភាពខ្ពស់' },
+            { id: 8, name: 'សេរ៉ូមខឡាជេនជំនួយស្បែកស', price: 0, category: 'ប្រភេទសេរ៉ូម', image: 'serum.png', desc: 'គុណភាពខ្ពស់' }
+        ];
+
+        let cart = [];
+
+        function renderProducts() {
+            const grid = document.getElementById('productGrid');
+            grid.innerHTML = products.map(p => `
+                <div class="bg-white rounded-2xl border border-gray-100 shadow-sm hover:shadow-xl transition-all overflow-hidden group">
+                    <div class="relative aspect-square overflow-hidden">
+                        <img src="${p.image}" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                    </div>
+                    <div class="p-5">
+                        <div class="text-[10px] font-bold text-blue-500 uppercase mb-2 tracking-widest">${p.category}</div>
+                        <h3 class="font-bold text-gray-900 mb-2 line-clamp-1 tracking-wide">${p.name}</h3>
+                        <p class="text-gray-500 text-xs mb-5 line-clamp-2 leading-relaxed">${p.desc}</p>
+                        <div class="flex items-center justify-between">
+                            <span class="text-xl font-bold tracking-tight">$${p.price}</span>
+                            <button onclick="addToCart(${p.id})" class="p-2.5 bg-gray-900 text-white rounded-xl hover:bg-blue-600 transition-all active:scale-95 shadow-md">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="M12 5v14"/></svg>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            `).join('');
+        }
+
+        window.addToCart = (id) => {
+            const product = products.find(p => p.id === id);
+            const exists = cart.find(item => item.id === id);
+            if (exists) {
+                exists.qty++;
+            } else {
+                cart.push({ ...product, qty: 1 });
+            }
+            updateCartUI();
+            document.getElementById('cartSidebar').classList.remove('hidden');
+        };
+
+        function updateCartUI() {
+            const count = cart.reduce((a, b) => a + b.qty, 0);
+            const cartCount = document.getElementById('cartCount');
+            cartCount.innerText = count;
+            cartCount.classList.toggle('hidden', count === 0);
+
+            const cartItems = document.getElementById('cartItems');
+            if (cart.length === 0) {
+                cartItems.innerHTML = '<div class="text-center text-gray-400 mt-20 font-medium">មិនទាន់មានទំនិញក្នុងកន្ត្រកទេ</div>';
+                document.getElementById('cartFooter').classList.add('hidden');
+            } else {
+                cartItems.innerHTML = cart.map(item => `
+                    <div class="flex gap-4 p-4 bg-gray-50 rounded-2xl border border-gray-100">
+                        <img src="${item.image}" class="w-16 h-20 object-cover rounded-xl shadow-sm">
+                        <div class="flex-1">
+                            <h4 class="font-bold text-sm tracking-wide">${item.name}</h4>
+                            <p class="text-blue-600 font-bold mb-2">$${item.price}</p>
+                            <div class="flex items-center gap-3">
+                                <button onclick="changeQty(${item.id}, -1)" class="w-7 h-7 flex items-center justify-center border rounded-lg bg-white shadow-sm hover:text-blue-600">-</button>
+                                <span class="text-sm font-bold">${item.qty}</span>
+                                <button onclick="changeQty(${item.id}, 1)" class="w-7 h-7 flex items-center justify-center border rounded-lg bg-white shadow-sm hover:text-blue-600">+</button>
+                            </div>
+                        </div>
+                    </div>
+                `).join('');
+                document.getElementById('cartFooter').classList.remove('hidden');
+                const total = cart.reduce((a, b) => a + (b.price * b.qty), 0);
+                document.getElementById('totalPrice').innerText = '$' + total.toLocaleString();
+            }
+        }
+
+        window.changeQty = (id, delta) => {
+            const item = cart.find(i => i.id === id);
+            item.qty += delta;
+            if (item.qty <= 0) {
+                cart = cart.filter(i => i.id !== id);
+            }
+            updateCartUI();
+        };
+
+        document.getElementById('cartBtn').onclick = () => document.getElementById('cartSidebar').classList.remove('hidden');
+        document.getElementById('closeCart').onclick = () => document.getElementById('cartSidebar').classList.add('hidden');
+        document.getElementById('closeCartBtn').onclick = () => document.getElementById('cartSidebar').classList.add('hidden');
+
+        renderProducts();
+    </script>
+</body>
+</html>
